@@ -88,25 +88,6 @@
   }
   @media (max-width:540px){ .stats{grid-template-columns:1fr;} }
 
-  /* live lead band */
-  .lead-band{
-    background:var(--accent-wash); border:1px solid var(--border-strong);
-    border-radius:16px; padding:clamp(1.5rem,4vw,2.3rem);
-  }
-  .lead-tag{
-    font-family:var(--font-mono); font-size:.72rem; letter-spacing:.16em; text-transform:uppercase;
-    color:var(--accent-ink); display:inline-flex; align-items:center; gap:.5rem; margin-bottom:1rem;
-  }
-  .pulse{width:.5rem; height:.5rem; border-radius:50%; background:var(--accent); box-shadow:0 0 0 0 var(--accent); animation:pulse 2s infinite;}
-  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(217,118,44,.5);}70%{box-shadow:0 0 0 9px rgba(217,118,44,0);}100%{box-shadow:0 0 0 0 rgba(217,118,44,0);}}
-  .lead-big{
-    font-size:clamp(1.7rem,5.2vw,2.7rem); font-weight:800; letter-spacing:-.02em;
-    line-height:1.08; margin:0; text-wrap:balance;
-  }
-  .lead-big b{color:var(--accent-ink);}
-  .lead-sub{font-size:clamp(1.05rem,2.6vw,1.3rem); color:var(--muted); margin:.7rem 0 0;}
-  .lead-sub b{color:var(--text); font-weight:700;}
-
   /* video */
   .vhead{font-family:var(--font-mono); font-size:.74rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin:0 0 .9rem;}
   .video-wrap{position:relative; aspect-ratio:16/9; width:100%; border-radius:14px; overflow:hidden; background:var(--surface-2); box-shadow:var(--shadow);}
@@ -161,12 +142,6 @@
       <div class="stat"><div class="n">14<small>MO</small></div><div class="l">Building &amp; piloting</div></div>
     </section>
 
-    <section class="lead-band" aria-label="Current lead">
-      <span class="lead-tag"><span class="pulse"></span> Now in the pipeline</span>
-      <p class="lead-big">A <b>20-restaurant</b> group wants to connect.</p>
-      <p class="lead-sub">Starting with the first <b>3</b>.</p>
-    </section>
-
     <section aria-label="Product demo">
       <p class="vhead">// Product demo</p>
       <div class="video-wrap">
@@ -193,6 +168,10 @@
     <section class="pipe" aria-label="Client reporting">
       <p class="vhead">// Client reporting</p>
       <p><b>Reports UI, refined</b> - shaped the client-facing report through rounds of direct restaurant feedback into its final version.</p>
+    </section>
+
+    <section style="margin-top:2rem; padding-top:1.5rem; border-top:1px solid var(--border); font-size:.95rem; color:var(--muted); line-height:1.5;">
+      <p style="margin:0;"><b style="color:var(--text);">Ready to start:</b> a 20-restaurant group is ready to work with. Three of them to begin with.</p>
     </section>
 
     <div class="foot">
